@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.4](https://github.com/timdixon82/Social-Media-Accessibility-Checker-Extension/compare/v1.2.3...v1.2.4) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** patch glob and minimatch security alerts ([d8c088a](https://github.com/timdixon82/Social-Media-Accessibility-Checker-Extension/commit/d8c088a0916e4d2663b8fabea840f5b751791560))
+* **deps:** patch glob and minimatch security alerts ([d82bf14](https://github.com/timdixon82/Social-Media-Accessibility-Checker-Extension/commit/d82bf14f5620c45344e1421e576c148dc3bfd1cd))
+
 ## [1.2.3](https://github.com/timdixon82/Social-Media-Accessibility-Checker-Extension/compare/v1.2.2...v1.2.3) (2026-11-12)
 
 
