@@ -21,20 +21,20 @@
     "@gutenye/ocr-browser": "1.4.9",
     "jszip": "3.10.2",
     "onnxruntime-web": "1.31.1",
-    "pdfmake": "0.3.15"
+    "pdfmake": "0.3.16"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
     "@eslint/js": "10.0.1",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.66.0",
     "copy-webpack-plugin": "14.0.0",
-    "eslint": "10.16.0",
-    "globals": "17.14.0",
+    "eslint": "10.17.0",
+    "globals": "17.15.0",
     "htmlhint": "1.9.2",
-    "stylelint": "18.1.0",
+    "stylelint": "18.2.0",
     "stylelint-config-standard": "41.1.0",
     "webpack": "5.113.0",
-    "webpack-cli": "7.3.1"
+    "webpack-cli": "7.3.3"
   },
   "overrides": {
     "protobufjs": "^7.6.1",
